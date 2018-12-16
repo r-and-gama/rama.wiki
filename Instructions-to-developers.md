@@ -10,4 +10,6 @@ Here are some _"rules"_ to follow in order to harmonize the development of the p
 * in case you're assigned an issue or a review together with somebody else, and if you decide to work on it, please indicate so in a message so that the other people assigned the same issue be informed;
 * please write clear, concise and easy-to-understand issues. Don't forget that, ideally, that should be understandable by anyone;
 * whenever you write an issue reporting a bug, please provide a minimal reproducible example;
-* before reporting a bug, make sure that you have (1) pulled from origin/master, (2) rebuilt the package locally and (3) cleaned the environment. 
+* before reporting a bug, make sure that you have (1) pulled from origin/master, (2) rebuilt the package locally and (3) cleaned the environment;
+* whenever you intend to modified a function, it has to pass all the test: do not change the behavior of this function without first having everyone's opinion;
+* try to use branches as much as you can and ask for review and pulling to somebody else. Quick fixes and changes can of course be pushed directly to master.
