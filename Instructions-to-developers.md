@@ -20,3 +20,4 @@ Before you do a pull request of a branch, please
     * rebuild the package;
     * check the package;
     * and resolve all potential problem locally on your branch before pushing to `origin` it and requesting a pull from `origin master`.
+* make as specific issues, commits and branches as possible. Never put 2 different unrelated things in a same issue, a same commit or a same branch. 
