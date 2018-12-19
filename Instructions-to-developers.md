@@ -13,3 +13,10 @@ Here are some _"rules"_ to follow in order to harmonize the development of the p
 * before reporting a bug, make sure that you have (1) pulled from origin/master, (2) rebuilt the package locally and (3) cleaned the environment;
 * whenever you intend to modified a function, it has to pass all the test: do not change the behavior of this function without first having everyone's opinion;
 * try to use branches as much as you can and ask for review and pulling to somebody else. Quick fixes and changes can of course be pushed directly to master.
+Before you do a pull request of a branch, please
+    * `git pull origin master` onto your local branch;
+    * clean your environment;
+    * delete potential logs of previous build attempts;
+    * rebuild the package;
+    * check the package;
+    * and resolve all potential problem locally on your branch before pushing to `origin` it and requesting a pull from `origin master`.
