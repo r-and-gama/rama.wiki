@@ -21,3 +21,4 @@ Before you do a pull request of a branch, please
     * check the package;
     * and resolve all potential problem locally on your branch before pushing to `origin` it and requesting a pull from `origin master`.
 * make as specific issues, commits and branches as possible. Never put 2 different unrelated things in a same issue, a same commit or a same branch. 
+* whenever you merge a pull request that fix an issue, please don't forget to close the corresponding issue.
