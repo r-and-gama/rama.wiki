@@ -23,3 +23,4 @@ Before you do a pull request of a branch and before you merge a branch, please
 * make as specific issues, commits and branches as possible. Never put 2 different unrelated things in a same issue, a same commit or a same branch. 
 * whenever you merge a pull request that fix an issue, please don't forget to close the corresponding issue.
 * please don't forget to rebuild the website whenever you change the documentation. To do so, type `.buildsite()` at the command line. If this function is absent from your working environnement, you can generate it by typing `source("building_package_and_website/buildsite.R")` at the command line.
+* DO NOT edit the files of the folder `inst/doc`: the files are the vignettes and are generated automatically from the files in the folder `vignettes`.
